@@ -25,3 +25,23 @@ SciTrack/
 ├── screenshots/           # Frontend UI screenshots
 ├── .gitignore
 └── README.md
+
+
+How to Run Locally
+1. Backend (FastAPI)
+Bash
+cd foodtrack_backend
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+API Base URL: http://127.0.0.1:8000
+
+2. Frontend (React + Vite)
+Bash
+cd foodtrack_frontend
+npm install
+npm run dev
+Desktop URL: https://localhost:5174
+
+Mobile URL (same Wi-Fi): https://<YOUR-LOCAL-IP>:5174
